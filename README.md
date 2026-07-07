@@ -23,13 +23,9 @@ This project was built to provide a practical understanding of how **Transformer
 
 # 📸 Demo
 
-> Add screenshots of the application here after uploading the project to GitHub.
+## Application Screenshot
 
-Example:
-
-* Home Screen
-* Attention Heatmap
-* Token Visualization
+![Transformer Attention Visualizer](attention_heatmap.png)
 
 ---
 
